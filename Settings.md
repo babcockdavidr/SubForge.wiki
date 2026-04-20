@@ -46,11 +46,31 @@ Add folders for SubForge to monitor continuously while running.
 
 ![Settings, Watch Folders](https://github.com/babcockdavidr/SubForge/blob/master/images/Settings_Watch_Screenshot.png)
 
-Any new subtitle file that appears in a watched folder (including subfolders) is automatically cleaned in the background using the current global cleaning options and default sensitivity. Uses OS-level file system notifications — no polling, no CPU overhead while idle. A green badge in the status bar shows how many folders are active. Watch folder errors appear in both the status bar and the error log.
+The **Watch Folders** tab in Settings lets you tell SubForge to monitor one or more folders continuously while the app is running. Any new subtitle file that appears in a watched folder is cleaned automatically — no manual intervention needed.
 
-When you add a folder that already contains subtitle files, a confirmation dialog lists the file count and the current sensitivity level and asks you to confirm before running an immediate recursive clean pass on the existing files.
+**When to use it:**
+- Your download client saves subtitle files to a known folder — SubForge cleans them the moment they land, before you even open them
+- You have separate folders for movies and TV shows on different drives — add them both, since the watch list supports multiple folders
+- You want a hands-off cleaning pass on anything that comes in overnight
 
-Watched folders and their configuration persist in `settings.json` and are restored automatically on the next launch. See the **Watch Folders** section below for full workflow details.
+**How it works:**
+
+SubForge uses `QFileSystemWatcher`, which receives OS-level directory change notifications — there is no polling and no performance overhead when folders are idle. When a change is detected, SubForge checks for subtitle files it has not seen before in that directory. New files are cleaned in a background thread using the current global cleaning options and the default sensitivity setting from Settings > General. The UI is never blocked.
+
+The status bar shows a green **● Watching N folder(s)** badge whenever any watch folders are active. When a file is cleaned, the status bar shows the filename and how many ad blocks were removed. Errors are shown in the same location.
+
+Watch folder configuration is saved in `settings.json` and restored automatically on the next launch, so you configure them once and forget about them.
+
+**Workflow:**
+1. Open **⚙ Settings** and go to the **Watch Folders** tab
+2. Click **Add Folder…** and select a folder to monitor — repeat for each folder you want to watch
+3. Click **Save** — SubForge begins watching immediately. The green badge appears in the status bar
+4. To stop watching a folder, open Settings > Watch Folders, select it in the list, and click **Remove**, then Save
+
+**Notes:**
+- Cleaning uses whatever sensitivity and cleaning options are active at the time the file appears — there is no per-folder configuration
+- Watch folders only run while SubForge is open. Files that arrived while SubForge was closed are not retroactively cleaned on the next launch (use the Batch tab for that)
+- The same folder can safely be your Batch target and a watch folder at the same time
 
 # Scheduler
 
@@ -58,15 +78,37 @@ Configure folders to be scanned automatically on a flexible recurring schedule.
 
 ![Settings, Scheduler](https://github.com/babcockdavidr/SubForge/blob/master/images/Settings_Scheduler_Screenshot.png)
 
-When adding a schedule, choose from three interval modes:
+The **Scheduler** tab in Settings lets you configure folders to be scanned automatically on a flexible recurring schedule. Unlike Watch Folders (which only react to new files), scheduled scans clean everything in the folder at each run, including files that were there before.
 
-- **Minutes** — scan every X minutes (e.g. every 30 minutes)
-- **Hours** — scan every X hours (e.g. every 2 hours)
-- **Days** — scan every X days at a specific HH:MM wall-clock time (e.g. every 1 day at 02:00)
+**When to use it:**
+- You want a regular overnight pass on your subtitle library to catch anything that slipped through
+- Your download client renames or moves files after delivery, so Watch Folders can't reliably catch them
+- You prefer a predictable, time-based approach rather than an event-driven one
 
-Enter any positive number — there are no fixed presets. Each scheduled job runs in the background using the current global cleaning options and default sensitivity. On startup, any overdue jobs run immediately. Scheduled scans are deferred while a manual Batch or Embedded Subs scan is in progress. The status bar shows a message when each scheduled scan starts and when it completes.
+**How it works:**
 
-Schedule configuration, including the last-run timestamp for each job, persists in `settings.json`. See the **Scheduled Scanning** section below for full workflow details.
+Each scheduled job has a folder and an interval. You choose from three modes: every X minutes, every X hours, or every X days at a specific HH:MM wall-clock time — with any number you want, no fixed presets. SubForge records the last time each job ran in `settings.json`. A timer checks every 60 seconds whether any schedule is overdue. When one is, the scan runs in a background thread — the UI is never blocked. All subtitle files in the folder are scanned recursively, and any with ad blocks above the current default sensitivity threshold are cleaned and written back in place.
+
+**Startup catch-up:** If SubForge was closed when a scheduled scan was due, it runs immediately on the next launch, before the 60-second timer fires.
+
+**Manual scan priority:** Scheduled scans will not start while a Batch or Embedded Subs scan is already running. The scheduler waits for the manual scan to finish before checking again.
+
+**Workflow:**
+1. Open **⚙ Settings** and go to the **Scheduler** tab
+2. Click **Add Schedule…** — a dialog opens with a folder picker and three interval options
+3. Browse for the folder you want to scan
+4. Select your interval mode and enter a number:
+   - **Minutes** — e.g. `30` to scan every 30 minutes
+   - **Hours** — e.g. `2` to scan every 2 hours
+   - **Days at** — e.g. `1` day at `02:00` to scan nightly at 2 AM
+5. Click **OK**, then **Save** — the schedule is active immediately
+6. The status bar shows a brief message when a scheduled scan starts and again when it finishes, including how many files were cleaned
+7. To remove a schedule, select it in the list and click **Remove**, then Save
+
+**Notes:**
+- Cleaning uses the global cleaning options and the default sensitivity from Settings > General at the time the scan runs — there is no per-schedule configuration
+- Each job's last-run timestamp is saved immediately when the scan starts, so a crash during the scan will not cause it to re-run on the next launch
+- Multiple schedules can overlap (e.g. the same folder can be watched and scheduled) — they operate independently
 
 # About
 
