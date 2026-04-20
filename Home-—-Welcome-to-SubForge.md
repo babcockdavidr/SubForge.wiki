@@ -34,7 +34,7 @@ But SubForge is more than a cleaner. It can scan image-based subtitle tracks tha
 
 ## Requirements
 
-**If using the installer or standalone executable:** no additional requirements — just download and run.
+**If using the installer or standalone executable:** no additional requirements to use the subtitle cleaning or conversion features — just download and run. However, to edit embedded subtitles or use OCR or transcription features, additional tools are required. SubForge will prompt you to install these additional dependencies on first run and will detect the dependencies at their default installation locations. If you install the dependencies in a non-default location, you can link to them in Settings > Paths.
 
 **If running from source:**
 - Python 3.10 or newer
