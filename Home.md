@@ -1,11 +1,10 @@
-# <img src="/../subforge.png" width="60" height="60"> SubForge — v1.0.1: Scheduled Scanning & Timing Tools
-
+# <img src="/../subforge.png" width="60" height="60"> SubForge
 **Clean, scan, and create subtitle files — all in one place, all on your machine.**
 
 SubForge is the ultimate cross-platform, GUI-enabled, multi-format subtitle cleaning and creation tool. Supports `.srt` · `.ass` · `.ssa` · `.vtt` · `.ttml` · `.sami` · `.sub` · and embedded subtitles inside `.mkv` · `.mp4` · and more — including PGS and VOBSUB image-based tracks via OCR, and audio transcription via Whisper AI.
 
 SubForge's ad-detection engine is built on a regex-based scoring system, incorporating elements from the original detection logic in [KBlixt/subcleaner](https://github.com/KBlixt/subcleaner), and extended far beyond it: a full GUI, multi-format support, batch processing, embedded subtitle scanning, image track OCR, MKVToolNix and ffmpeg integration, AI audio transcription, and an in-app regex profile editor.
-![alt](url)
+
 ---
 
 ## Why SubForge
