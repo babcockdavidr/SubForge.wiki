@@ -3,7 +3,7 @@ For cleaning an entire media library in one pass, including libraries where each
 
 ![Batch Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Batch_Screenshot.png)
 
-## **Workflow:**
+## Workflow
 1. Click **Add Folder** to choose a root folder — SubForge will scan it recursively
 2. Click **Scan** — every subtitle file found is analysed in a background thread. Results appear in the table as they complete
 3. The table shows each file with its ad count, opts count, and warning count. Click any column header to sort
