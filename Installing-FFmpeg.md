@@ -1,5 +1,7 @@
 **(required for Embedded Subs and MP4 remux)**
 
+---
+
 # Why do I need FFmpeg?
 
 FFmpeg provides `ffprobe` (used for subtitle stream detection) and `ffmpeg` (used for MP4 remuxing and image subtitle extraction). It is not required for cleaning standalone subtitle files or for MKV remux.
