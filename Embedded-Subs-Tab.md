@@ -3,7 +3,7 @@ For scanning, editing, and cleaning embedded subtitle tracks inside video files 
 
 ![Embedded Subs Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Embedded_Screenshot.png)
 
-## Workflow
+# Workflow
 1. Click **Add Folder** to choose a folder — SubForge scans recursively for `.mkv`, `.mp4`, `.m4v`, `.avi`, `.ts`, and other container formats
 2. Click **Scan** — ffprobe reads each file's subtitle streams. Text tracks are analysed immediately; image tracks are flagged for OCR
 3. Each video appears in the left list with a color-coded summary of its subtitle tracks
