@@ -3,7 +3,7 @@
 
 SubForge is the ultimate cross-platform, GUI-enabled, multi-format subtitle cleaning and creation tool. Supports `.srt` · `.ass` · `.ssa` · `.vtt` · `.ttml` · `.sami` · `.sub` · and embedded subtitles inside `.mkv` · `.mp4` · and more — including PGS and VOBSUB image-based tracks via OCR, and audio transcription via Whisper AI.
 
-SubForge's ad-detection engine is built on a regex-based scoring system, incorporating elements from the original detection logic in [KBlixt/subcleaner](https://github.com/KBlixt/subcleaner), and extended far beyond it: a full [[GUI|GUI Overview]], multi-format support, [[batch processing|Batch Tab]], [[embedded subtitle scanning|Embedded Subs Tab]], [[image track OCR|Image Subs Tab]], MKVToolNix and ffmpeg integration, [[AI audio transcription|Transcribe Tab]], and an in-app [[regex profile editor|Regex Editor Tab]].
+SubForge's ad-detection engine is built on a regex-based scoring system, incorporating elements from the original detection logic in [KBlixt/subcleaner](https://github.com/KBlixt/subcleaner), and extended far beyond it: a full [[GUI|GUI Overview]], multi-format support, [[batch processing|Batch Tab]], [[embedded subtitle scanning|Embedded Subs Tab]], [[image track OCR|Image Subs Tab]], [[MKVToolNix|Installing MKVToolNix]] and [[ffmpeg|Installing FFmpeg]] integration, [[AI audio transcription|Transcribe Tab]], and an in-app [[regex profile editor|Regex Editor Tab]].
 
 ---
 
@@ -17,7 +17,7 @@ But SubForge is more than a cleaner. It can scan image-based subtitle tracks tha
 
 **Compared to manual editing:** Finding and removing junk blocks by hand in a text editor across hundreds or thousands of files is tedious and error-prone. SubForge automates detection across entire libraries in one pass.
 
-**Compared to the original subcleaner:** SubForge shares subcleaner's foundational detection approach — regex profiles scored against subtitle blocks — but has been extended into a completely different application. SubForge adds a [[full graphical interface|GUI Overview]], support for every major subtitle format (subcleaner only handles `.srt`), [[batch processing|Batch Tab]] with a live sensitivity slider, [[embedded subtitle scanning|Embedded Subs Tab]] via ffprobe, MKVToolNix and ffmpeg remuxing, [[PGS and VOBSUB OCR via Tesseract|Image Subs Tab]], [[Whisper AI audio transcription|Transcribe Tab]], [[format conversion|Convert Format Tab]] across SRT/ASS/SSA/VTT/TTML/SAMI/MicroDVD, an in-app [[regex editor|Regex Editor Tab]], and 14 language packs. The detection engine itself has been significantly expanded with additional scoring logic, contextual punishers, structural detectors, and cleaning options that go well beyond what subcleaner provides.
+**Compared to the original subcleaner:** SubForge shares subcleaner's foundational detection approach — regex profiles scored against subtitle blocks — but has been extended into a completely different application. SubForge adds a [[full graphical interface|GUI Overview]], support for every major subtitle format (subcleaner only handles `.srt`), [[batch processing|Batch Tab]] with a live sensitivity slider, [[embedded subtitle scanning|Embedded Subs Tab]] via [[ffprobe|Installing FFmpeg]], [[MKVToolNix|Installing MKVToolNix]] and [[ffmpeg|Installing FFmpeg]] remuxing, [[PGS and VOBSUB OCR via Tesseract|Image Subs Tab]], [[Whisper AI audio transcription|Transcribe Tab]], [[format conversion|Convert Format Tab]] across SRT/ASS/SSA/VTT/TTML/SAMI/MicroDVD, an in-app [[regex editor|Regex Editor Tab]], and 14 language packs. The detection engine itself has been significantly expanded with additional scoring logic, contextual punishers, structural detectors, and cleaning options that go well beyond what subcleaner provides.
 
 **Compared to online subtitle cleaners:** Online tools require uploading your files to a third-party server. SubForge runs entirely on your machine. No files ever leave your computer. No accounts. No internet connection required during use. No ads. To this author's knowledge, no online subtitle tool supports recursive folder scanning, embedded subtitle cleaning, image-track OCR, or AI audio transcription — all of which SubForge handles natively.
 
@@ -38,8 +38,8 @@ But SubForge is more than a cleaner. It can scan image-based subtitle tracks tha
 
 **If running from source:**
 - Python 3.10 or newer
-- FFmpeg (optional — only needed for Embedded Subs and MP4 remux)
-- MKVToolNix (optional — only needed for Clean & Remux on MKV files)
+- [[FFmpeg|Installing FFmpeg]] (optional — only needed for Embedded Subs and MP4 remux)
+- [[MKVToolNix|Installing MKVToolNix]] (optional — only needed for Clean & Remux on MKV files)
 - Tesseract OCR (optional — only needed for the Image Subs tab)
 - faster-whisper (optional — only needed for the Transcribe tab)
 
