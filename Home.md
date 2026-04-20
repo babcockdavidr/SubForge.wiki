@@ -1,4 +1,4 @@
-# <img src="/../subforge.png" width="60" height="60"> SubForge
+# <img src="https://github.com/babcockdavidr/SubForge/blob/master/subforge.png" alt="SubForge Logo" width="40"/> SubForge
 **Clean, scan, and create subtitle files — all in one place, all on your machine.**
 
 SubForge is the ultimate cross-platform, GUI-enabled, multi-format subtitle cleaning and creation tool. Supports `.srt` · `.ass` · `.ssa` · `.vtt` · `.ttml` · `.sami` · `.sub` · and embedded subtitles inside `.mkv` · `.mp4` · and more — including PGS and VOBSUB image-based tracks via OCR, and audio transcription via Whisper AI.
