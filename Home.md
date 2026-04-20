@@ -28,7 +28,7 @@ But SubForge is more than a cleaner. It can scan image-based subtitle tracks tha
 - **Open source** — every line of code is visible and auditable. The detection patterns are plain text `.conf` files you can read, edit, and extend yourself.
 - **No subscription, no license, no expiry** — SubForge is free software. There is no paid tier, no feature gating, and no nag screens.
 - **Non-destructive by default** — SubForge asks for confirmation before writing any file. Dry-run mode lets you preview exactly what would be removed without touching anything.
-- **Scriptable** — the full CLI is available for automation, cron jobs, and integration with other tools, with no GUI dependency.
+- **Scriptable** — the full [[CLI|CLI Reference]] is available for automation, cron jobs, and integration with other tools, with no GUI dependency.
 
 ---
 
