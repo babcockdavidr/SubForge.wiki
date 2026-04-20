@@ -4,7 +4,7 @@ For converting subtitle files between the seven supported formats — individual
 
 ![Convert Format Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Convert_Screenshot.png)
 
-## Single file
+## Single File Conversion Workflow
 
 1. Drop a subtitle file onto the drop zone, or use **Browse**
 2. Choose the output format from the **Output format** dropdown
@@ -12,7 +12,7 @@ For converting subtitle files between the seven supported formats — individual
 4. Check **Keep backup** to copy the source file to `filename.backup.ext` before writing
 5. Click **Convert** — the output is written next to the source file using the same stem and the new extension
 
-## Batch
+## Batch Conversion Workflow
 
 1. Click **Browse** to choose a folder
 2. Choose the target format from the **Convert to** dropdown
