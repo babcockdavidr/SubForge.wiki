@@ -4,7 +4,8 @@ For loading, inspecting, and cleaning individual subtitle files.
 
 ![Single File Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Single_Screenshot.png)
 
-**Workflow:**
+## Workflow
+
 1. Drop one or more subtitle files onto the drop zone, or use **Browse** / **Open Folder**
 2. Files are analysed automatically in a background thread — the file queue on the left turns red for files with ads, orange for warnings, or green for clean. The color reflects the file's status at the time it was analyzed; it does not update when the sensitivity slider is moved
 3. Each subtitle block is listed with its timestamp, confidence score, and a colour indicator (red = ad, orange = warning, grey = clean)
