@@ -30,4 +30,4 @@ python subforge.py movie.mkv --scan-video
 python subforge.py /media/movies -r --scan-video
 ```
 
-> **Note:** Image Subs (OCR) and Transcribe (Whisper) are GUI-only features. They depend on Tesseract and faster-whisper respectively and cannot be driven from the CLI.
+> **Note:** [[Image Subs|Image Subs Tab]] (OCR) and [[Transcribe|Transcribe Tab]] (Whisper) are GUI-only features. They depend on Tesseract and faster-whisper respectively and cannot be driven from the CLI.
