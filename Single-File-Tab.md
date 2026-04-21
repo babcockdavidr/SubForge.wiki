@@ -1,5 +1,3 @@
-# Tab Layout
-
 For loading, inspecting, and cleaning individual subtitle files.
 
 ![Single File Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Single_Screenshot.png)
