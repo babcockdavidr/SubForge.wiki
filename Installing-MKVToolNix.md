@@ -1,7 +1,3 @@
-**(required for Clean & Remux on MKV files)**
-
----
-
 # Why do I need MKVToolNix?
 
 MKVToolNix provides `mkvmerge`, which SubForge uses to rebuild MKV files with cleaned subtitle tracks replacing the originals. It is not required for MP4 remuxing.
