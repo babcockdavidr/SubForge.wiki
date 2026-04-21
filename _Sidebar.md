@@ -1,6 +1,9 @@
-* [Home](Home)
+**Welcome to SubForge**
 
-* **Main Workflow**
+* **[Home](Home)**
+
+* **GUI Features**
+  * [GUI Overview](GUI-Overview)
   * [Single File Tab](Single-File-Tab)
   * [Batch Tab](Batch-Tab)
   * [Embedded Subs Tab](Embedded-Subs-Tab)
@@ -12,9 +15,7 @@
 * **Configuration**
   * [Settings](Settings)
 
-* **Reference**
-  * [GUI Overview](GUI-Overview)
-  * [CLI Reference](CLI-Reference)
+* **[CLI Reference](CLI-Reference)**
 
 * **Optional Dependencies**
   * [Installing FFmpeg](Installing-FFmpeg)
