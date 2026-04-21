@@ -1,4 +1,3 @@
-# Tab Layout
 For scanning, editing, and cleaning embedded subtitle tracks inside video files without extracting them first.
 
 ![Embedded Subs Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Embedded_Screenshot.png)
