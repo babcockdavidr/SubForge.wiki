@@ -1,5 +1,3 @@
-# Tab Layout
-
 For managing and editing the regex profiles that drive ad detection.
 
 ![Regex Editor Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Regex_Screenshot.png)
