@@ -1,5 +1,3 @@
-# Settings Layout
-
 Click **⚙ Settings** in the toolbar to open the Settings dialog. It has six tabs: **General**, **Cleaning Options**, **Paths**, **Watch Folders**, **Scheduler**, and **About**. Settings are saved automatically to `settings.json` in SubForge's data directory.
 
 ## General
