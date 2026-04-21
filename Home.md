@@ -23,7 +23,7 @@ But SubForge is more than a cleaner. It can scan image-based subtitle tracks tha
 
 ### Key properties
 
-- **Fully local** — zero automatic network calls, zero telemetry, zero data collection. SubForge only makes a single network call when you press the Check for Updates button.
+- **Fully local** — no automatic network calls, no telemetry, no data collection. SubForge only makes a single network call when you press the Check for Updates button.
 - **Cross-platform** — written entirely in Python and PyQt6, SubForge runs on Windows, macOS, and Linux without modification. The same code, the same interface, everywhere.
 - **Open source** — every line of code is visible and auditable. The detection patterns are plain text `.conf` files you can read, edit, and extend yourself.
 - **No subscription, no license, no expiry** — SubForge is free software. There is no paid tier, no feature gating, and no nag screens.
