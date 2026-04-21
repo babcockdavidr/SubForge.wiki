@@ -1,5 +1,3 @@
-# Tab Layout
-
 For converting subtitle files between the seven supported formats — individually or across an entire folder in one pass.
 
 ![Convert Format Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Convert_Screenshot.png)
