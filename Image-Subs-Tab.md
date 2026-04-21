@@ -1,5 +1,3 @@
-# Tab Layout
-
 For scanning PGS (Blu-ray) and VOBSUB (DVD) image-based subtitle tracks using Tesseract OCR.
 
 ![Image Subs Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Image_Subs_Screenshot.png)
