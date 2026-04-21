@@ -1,4 +1,3 @@
-# Tab Layout
 For cleaning an entire media library in one pass, including libraries where each movie or show lives in its own subfolder.
 
 ![Batch Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Batch_Screenshot.png)
