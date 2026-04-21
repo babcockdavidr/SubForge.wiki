@@ -1,5 +1,3 @@
-# Tab Layout
-
 For generating subtitle files from a video's audio track using Whisper AI — entirely on your own machine, with no internet connection required after model download.
 
 ![Transcribe Tab](https://github.com/babcockdavidr/SubForge/blob/master/images/Transcribe_Screenshot.png)
