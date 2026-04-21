@@ -11,8 +11,6 @@
   * [Transcribe Tab](Transcribe-Tab)
   * [Convert Format Tab](Convert-Format-Tab)
   * [Regex Editor Tab](Regex-Editor-Tab)
-
-* **Configuration**
   * [Settings](Settings)
 
 * **[CLI Reference](CLI-Reference)**
